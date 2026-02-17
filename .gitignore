@@ -6,3 +6,13 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+playwright/.auth
+.playwright*
+.vscode
+
+*.env
+
+.claude
+.github/agents
+
